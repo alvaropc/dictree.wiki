@@ -2,7 +2,7 @@ Welcome to the dictree wiki!
 
 Dictree is here to solve some problems I found working with python dictionaries.
 
-Sometimes, I had to deal with yaml files in which the information is clearly divided in levels, for instance, something like this:
+Sometimes, I had to deal with yaml files in which the information was clearly divided in levels, for instance, something like this:
 
 ```
 project: test
